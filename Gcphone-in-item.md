@@ -9,6 +9,12 @@ INSERT INTO shops (id, name, item, price) VALUES (98, 'TwentyFourSeven', 'phone'
 ```
 
 2. in client/main.lua, search : 
+Add on top of your file: 
+```lua
+ESX = nil
+```
+
+Now in client/main.lua, search : 
 ```lua
 Citizen.CreateThread(function()
 
