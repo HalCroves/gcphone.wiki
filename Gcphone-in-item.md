@@ -8,8 +8,7 @@ INSERT INTO `items` (`name`, `label`, `limit`) VALUES
 INSERT INTO shops (id, name, item, price) VALUES (98, 'TwentyFourSeven', 'phone', 175), (99, 'RobsLiquor', 'phone', 175), (100, 'LTDgasoline', 'phone', 175);
 ```
 
-2. in client/main.lua, search : 
-Add on top of your file: 
+2. Add on top of your file: 
 ```lua
 ESX = nil
 ```
