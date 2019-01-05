@@ -42,7 +42,7 @@ Citizen.CreateThread(function()
 				if qtty > 0 then
 					TooglePhone()
 				else
-					ESX.ShowNotification("Vous n'avez pas de ~r~téléphone~s~")
+					TriggerEvent('esx:showNotification', "Vous n'avez pas de ~r~téléphone~s~")
 				end
 			end, 'phone')
 		end
