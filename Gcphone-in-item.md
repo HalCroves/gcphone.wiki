@@ -7,7 +7,7 @@ INSERT INTO `items` (`name`, `label`, `limit`) VALUES
 ;
 INSERT INTO shops (id, name, item, price) VALUES (98, 'TwentyFourSeven', 'phone', 175), (99, 'RobsLiquor', 'phone', 175), (100, 'LTDgasoline', 'phone', 175);
 ```
-Add on top of your client/main.lua add : 
+Add on top of your client/main.lua : 
 ```lua
 ESX              = nil
 
