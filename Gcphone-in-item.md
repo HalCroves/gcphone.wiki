@@ -7,6 +7,17 @@ INSERT INTO `items` (`name`, `label`, `limit`) VALUES
 ;
 INSERT INTO shops (id, name, item, price) VALUES (98, 'TwentyFourSeven', 'phone', 175), (99, 'RobsLiquor', 'phone', 175), (100, 'LTDgasoline', 'phone', 175);
 ```
+Add on top of your client/main.lua add : 
+```lua
+ESX              = nil
+
+Citizen.CreateThread(function()
+	while ESX == nil do
+		TriggerEvent('esx:getSharedObject', function(obj) ESX = obj end)
+		Citizen.Wait(0)
+	end
+end)
+```
 
 Now in client/main.lua, search : 
 ```lua
